@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./pbs-control-box.module.css";
 
@@ -55,7 +54,6 @@ export default function PbsControlBoxPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         {/* 1. Hero Section */}

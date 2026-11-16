@@ -1559,6 +1559,7 @@
   .imageBox,
   .showcaseImgBox {
     height: 320px;
+    max-width: 100%;
   }
 
   .variantsGrid {

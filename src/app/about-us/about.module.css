@@ -698,3 +698,12 @@
 
 
 
+
+/* Phone: keep the hero headline to a few lines. */
+@media (max-width: 600px) {
+  .heroTitle,
+  .heroTitleHighlight {
+    font-size: clamp(28px, 9vw, 36px);
+    line-height: 1.2;
+  }
+}

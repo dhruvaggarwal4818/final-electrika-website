@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./flood-light.module.css";
 
@@ -48,7 +47,6 @@ export default function FloodLightPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         {/* 1. Hero Section */}
@@ -112,7 +110,7 @@ export default function FloodLightPage() {
         <section className={styles.featuresSection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Key Features</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Built for safety, visibility, and long service life</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Built for safety, visibility, and long service life</h2>
             <p className={styles.sectionIntro}>
               Quality-assured products backed by technical expertise and pan-India logistics.
             </p>
@@ -164,7 +162,7 @@ export default function FloodLightPage() {
         <section className={styles.gallerySection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow} style={{ color: '#f97316', marginBottom: '16px', display: 'block', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '14px' }}>Image Gallery</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '40px' }}>Professional product views</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '40px' }}>Professional product views</h2>
 
             <div className={styles.galleryGrid}>
               {galleryItems.map((item, index) => (

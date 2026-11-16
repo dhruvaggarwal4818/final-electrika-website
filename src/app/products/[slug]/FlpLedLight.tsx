@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./flp-led-light.module.css";
 
@@ -88,7 +87,6 @@ export default function FlameproofLedLight() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         

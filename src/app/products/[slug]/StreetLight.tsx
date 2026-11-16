@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./led-street-light.module.css";
 
@@ -68,7 +67,6 @@ export default function StreetLightPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
       <main className={styles.mainContent}>
 
         {/* HERO SECTION */}
@@ -134,7 +132,7 @@ export default function StreetLightPage() {
         <section className={styles.featuresSection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Key Features</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Why Choose This Street Light</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Why Choose This Street Light</h2>
             <p className={styles.sectionIntro}>
               Engineered for brightness, durability, and low cost of ownership across road and city lighting applications.
             </p>

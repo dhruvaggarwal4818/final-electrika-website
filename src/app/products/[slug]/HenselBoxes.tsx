@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./hensel-boxes.module.css";
 
@@ -88,7 +87,6 @@ export default function HenselBoxesPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         {/* 1. Hero Section */}

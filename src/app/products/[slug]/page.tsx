@@ -273,6 +273,8 @@ export default async function ProductDetailPage({ params }: PageProps) {
   return (
     <>
       {schemasJsonLd}
+      {/* One header for the whole page so it stays pinned all the way to the footer */}
+      <Header />
       {contentComponent}
       {/* AI Citation Content Blocks — always before Footer */}
       <ProductInfoBlocks slug={slug} />
@@ -284,7 +286,6 @@ export default async function ProductDetailPage({ params }: PageProps) {
 function FallbackProductPage({ slug }: { slug: string }) {
   return (
     <div className={styles.pageWrapper}>
-      <Header />
       <main className={styles.fallbackContent}>
         <div className={styles.container}>
           <h1>Product: {slug}</h1>

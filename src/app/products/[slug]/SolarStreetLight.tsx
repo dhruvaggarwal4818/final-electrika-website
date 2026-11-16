@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./solar-street-light.module.css";
 
@@ -83,7 +82,6 @@ export default function SolarStreetLightPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
       <main className={styles.mainContent}>
 
         {/* HERO SECTION */}
@@ -149,7 +147,7 @@ export default function SolarStreetLightPage() {
         <section className={styles.featuresSection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Key Features</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Why Choose Electrika Inc.</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Why Choose Electrika Inc.</h2>
             <p className={styles.sectionIntro}>
               Quality-assured products backed by technical expertise and pan-India delivery.
             </p>
@@ -172,7 +170,7 @@ export default function SolarStreetLightPage() {
         <section className={styles.compareSection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Compare Variants</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Which Solar Light Is Right for You?</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Which Solar Light Is Right for You?</h2>
             <p className={styles.sectionIntro}>
               A side-by-side comparison of all four configurations to help you choose the right fit for your site.
             </p>
@@ -220,7 +218,7 @@ export default function SolarStreetLightPage() {
         <section className={styles.variantsSection}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow} style={{ color: '#f97316', marginBottom: '16px', display: 'block', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '14px' }}>Product Range</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '40px' }}>The Full Variant Lineup</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '40px' }}>The Full Variant Lineup</h2>
             <p className={styles.sectionIntro}>
               Visual reference for each of the four solar street light configurations.
             </p>

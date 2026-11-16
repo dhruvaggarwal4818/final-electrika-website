@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./cable-drums.module.css";
 import { WHATSAPP_BASE_URL } from "@/data/constants";
@@ -36,7 +35,6 @@ export default function CableDrumsPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
       <main className={styles.mainContent}>
 
         {/* 1. Hero Section */}
@@ -81,7 +79,7 @@ export default function CableDrumsPage() {
         <section className={styles.featuresSection} style={{ backgroundColor: "#f5f7fa" }}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Product Gallery</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Schill Cable Drum — Hensel Fitted</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Schill Cable Drum — Hensel Fitted</h2>
             <p className={styles.sectionIntro} style={{ color: '#888' }}>
               Actual product photos from our stock. Available in 4 diameter sizes with custom socket & connector configurations.
             </p>
@@ -156,10 +154,10 @@ export default function CableDrumsPage() {
         <section className={styles.featuresSection} style={{ backgroundColor: "#f5f7fa", paddingTop: 0 }}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Available Sizes</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>4 Diameter Options</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>4 Diameter Options</h2>
             <p className={styles.sectionIntro} style={{ color: '#888' }}>Select the drum size based on cable capacity and portability requirement.</p>
 
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "24px", marginTop: "40px" }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(250px, 100%), 1fr))", gap: "24px", marginTop: "40px" }}>
               {sizes.map((s, i) => (
                 <div key={i} style={{ backgroundColor: '#fff', borderRadius: "20px", overflow: "hidden", position: "relative", border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ height: "4px", background: "#f97316", width: "100%", position: "absolute", top: 0, left: 0 }}></div>
@@ -197,7 +195,7 @@ export default function CableDrumsPage() {
         <section className={styles.featuresSection} style={{ backgroundColor: "#f5f7fa", paddingTop: 0 }}>
           <div className={styles.container}>
             <span className={styles.sectionEyebrow}>Customization</span>
-            <h2 className={styles.sectionTitle} style={{ fontSize: '40px', color: '#101820', marginBottom: '24px' }}>Build Your Configuration</h2>
+            <h2 className={styles.sectionTitle} style={{ fontSize: 'clamp(24px, 7vw, 40px)', color: '#101820', marginBottom: '24px' }}>Build Your Configuration</h2>
             <p className={styles.sectionIntro} style={{ color: '#888' }}>Every drum is assembled to order — pick your exact combination below.</p>
 
             <div className={styles.customizationGrid}>
@@ -224,7 +222,7 @@ export default function CableDrumsPage() {
         {/* QUICK FEATURES STRIP */}
         <section style={{ background: "#f5f7fa", paddingBottom: "80px" }}>
           <div className={styles.container}>
-            <div style={{ background: "#101a2c", borderRadius: "20px", padding: "50px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "40px", textAlign: "center" }}>
+            <div style={{ background: "#101a2c", borderRadius: "20px", padding: "clamp(24px, 6vw, 50px)", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(200px, 100%), 1fr))", gap: "40px", textAlign: "center" }}>
               <div>
                 <div style={{ marginBottom: "16px", height: "36px", display: "flex", justifyContent: "center", alignItems: "center" }}>
                   <img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg" alt="Germany Flag" style={{ height: "24px", width: "auto", borderRadius: "2px" }} />

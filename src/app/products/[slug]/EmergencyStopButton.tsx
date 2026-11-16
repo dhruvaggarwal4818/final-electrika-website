@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./emergency-stop.module.css";
 
@@ -69,7 +68,6 @@ export default function EmergencyStopButtonPage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         {/* 1. Hero Section */}
@@ -217,7 +215,7 @@ export default function EmergencyStopButtonPage() {
                 Trusted across critical infrastructure and industrial projects throughout India.
               </p>
             </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "16px" }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(180px, 100%), 1fr))", gap: "16px" }}>
               {useCases.map((uc, i) => (
                 <div key={i} style={{ backgroundColor: "#161630", border: "0.8px solid rgba(249,115,22,0.1)", borderRadius: "10px", padding: "24px 16px", textAlign: "center" }}>
                   <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: "48px", height: "48px", backgroundColor: "rgba(249,115,22,0.15)", borderRadius: "50%", marginBottom: "16px" }}>

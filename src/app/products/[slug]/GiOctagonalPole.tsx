@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./gi-octagonal-pole.module.css";
 
@@ -56,7 +55,6 @@ export default function GiOctagonalPolePage() {
 
   return (
     <div className={styles.pageWrapper}>
-      <Header />
 
       <main className={styles.mainContent}>
         {/* 1. Hero Section */}
@@ -169,7 +167,7 @@ export default function GiOctagonalPolePage() {
 
             <div className={styles.variantsGrid} style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
               gap: '24px'
             }}>
               {sizes.map((sz, idx) => (

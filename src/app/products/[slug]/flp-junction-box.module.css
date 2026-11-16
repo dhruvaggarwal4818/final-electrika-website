@@ -492,3 +492,41 @@
 .specsTable tr:hover .specValueHighlight {
   color: #f97316 !important;
 }
+
+/* Phone layout for the hero: readable title, stats in a 2x2 grid that never
+   break mid-value, and full-width stacked buttons. Kept last so it wins. */
+@media (max-width: 600px) {
+  .heroTitle {
+    font-size: clamp(26px, 8.5vw, 34px);
+    line-height: 1.2;
+  }
+
+  .heroMeta,
+  .metaGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 16px !important;
+  }
+
+  .metaVal {
+    font-size: clamp(17px, 5.4vw, 22px);
+    overflow-wrap: break-word;
+  }
+
+  .heroActions {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+  }
+
+  .heroActions > * {
+    width: 100% !important;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .sectionTitle {
+    font-size: clamp(24px, 7.5vw, 32px);
+    line-height: 1.25;
+  }
+}

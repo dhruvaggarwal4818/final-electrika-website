@@ -84,10 +84,19 @@ body {
   scroll-behavior: smooth;
 }
 
+/* Phones ignore overflow-x: hidden on <body> alone and still let the page
+   wobble sideways. Clipping on both <html> and <body> locks it, and "clip"
+   (unlike "hidden") keeps the sticky header working. "hidden" stays first
+   as a fallback for older browsers. */
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
 body {
   display: flex;
   flex-direction: column;
-  overflow-x: hidden;
 }
 
 a {

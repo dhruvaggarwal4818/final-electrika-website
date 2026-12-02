@@ -53,7 +53,7 @@ export interface BrandResource {
 }
 
 /** Date the /price-list page content was last changed. Used in the sitemap. */
-export const PRICE_LIST_PAGE_UPDATED = "2026-11-10";
+export const PRICE_LIST_PAGE_UPDATED = "2026-12-02";
 
 export const COMPANY_DOWNLOADS: BrandResource[] = [
   {
@@ -81,8 +81,8 @@ export const PRICE_LIST_BRANDS: BrandResource[] = [
     file: "/downloads/polycab-price-list.pdf",
     priceList: {
       id: "polycab",
-      effectiveLabel: "W.E.F. 21 October 2026",
-      reference: "LDC LP No. 06/2026-27",
+      effectiveLabel: "W.E.F. 27 November 2026",
+      reference: "LDC LP No. 09/2026-27",
       categories: [
         "Project wires (200-300 m)",
         "FR PVC single core and multicore flexible cables",
@@ -98,9 +98,9 @@ export const PRICE_LIST_BRANDS: BrandResource[] = [
         "Aluminium service wires",
         "Uninyvin cables",
       ],
-      fileSize: "6.5 MB",
+      fileSize: "6.8 MB",
       downloadName: "Electrika-Polycab-Price-List-2026-27.pdf",
-      sitemapLastModified: "2026-11-08",
+      sitemapLastModified: "2026-12-02",
     },
   },
   {

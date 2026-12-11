@@ -1,0 +1,83 @@
+/* "Visit Us" map section — sits between the Quick Enquiry form and the footer (home page only). */
+.mapSection {
+  background-color: var(--color-bg-page);
+  border-top: 0.8px solid var(--color-border);
+  padding: 64px var(--gutter-home);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 800px;
+}
+
+.eyebrow {
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-orange-home);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--color-title);
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--color-text-muted-light);
+}
+
+/* Full-width map card */
+.mapFrame {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  height: 480px;
+  background-color: var(--color-bg-panel);
+  border: 0.8px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.11);
+  overflow: hidden;
+}
+
+.iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .mapFrame {
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mapSection {
+    padding: 48px 16px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .mapFrame {
+    height: 340px;
+  }
+}

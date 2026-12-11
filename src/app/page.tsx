@@ -52,7 +52,6 @@ const REVEAL_SELECTORS = [
   styles.clientsGrid,
   styles.processStep,
   styles.statCard,
-  styles.testimonialCard,
 ].map((className) => `.${className}`);
 
 // Project Gallery
@@ -71,34 +70,6 @@ const CLIENTS = [
   { name: "Honda", src: "/figma_assets/brands/clients/honda.png", width: 69, height: 55 },
   { name: "Bharat Petroleum", src: "/figma_assets/brands/clients/bharat-petroleum.png", width: 52, height: 60 },
   { name: "DLF", src: "/figma_assets/brands/clients/dlf.png", width: 94, height: 40 },
-];
-
-// Testimonials
-const TESTIMONIALS = [
-  {
-    stars: "★★★★★",
-    quote: '"Supplied 30+ high mast poles for our highway project on schedule. Quality was exactly as specified — full documentation provided."',
-    authorInitials: "RK",
-    authorName: "Rajesh Kumar",
-    authorTitle: "Civil Contractor, Haryana PWD",
-    avatarBg: "#1a9fd8",
-  },
-  {
-    stars: "★★★★★",
-    quote: '"Best pricing on PCE industrial connectors. Their team helped us select the right IP-rated fittings for our plant. Very professional."',
-    authorInitials: "AS",
-    authorName: "Amit Sharma",
-    authorTitle: "Purchase Manager, Industrial Plant",
-    avatarBg: "#e8933a",
-  },
-  {
-    stars: "★★★★★",
-    quote: '"Quick quotation, helped us pick the right Hensel junction boxes for our hazardous area. Responsive and technically sound team."',
-    authorInitials: "PV",
-    authorName: "Priya Verma",
-    authorTitle: "Facility Manager, Logistics Park",
-    avatarBg: "#374151",
-  },
 ];
 
 export default function Home() {
@@ -596,40 +567,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 11. Testimonials Section */}
-        <section className={styles.testimonialsSection} aria-label="Customer reviews">
-          <div className={styles.container}>
-            <div className={styles.sectionHeaderCentered}>
-              <p className={styles.sectionEyebrow}>Client Reviews</p>
-              <h2 className={styles.sectionTitle}>What Our Clients Say</h2>
-              <div className={styles.accentLineCentered}></div>
-            </div>
-
-            <div className={styles.testimonialsGrid}>
-              {TESTIMONIALS.map((testi, idx) => (
-                <div key={idx} className={styles.testimonialCard}>
-                  <div className={styles.stars}>{testi.stars}</div>
-                  <p className={styles.quote}>{testi.quote}</p>
-                  <div className={styles.author}>
-                    <div className={styles.avatarWrapper}>
-                      <div className={styles.testimonialAvatar} style={{ backgroundColor: testi.avatarBg }}>
-                        {testi.authorInitials}
-                      </div>
-                    </div>
-                    <div className={styles.authorInfo}>
-                      <span className={styles.authorName}>{testi.authorName}</span>
-                      <span className={styles.authorTitle}>{testi.authorTitle}</span>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
       </main>
 
-      {/* 12. Footer (includes CTA banner and Enquiry form) */}
-      <Footer />
+      {/* 12. Footer (includes CTA banner, Enquiry form and store location map) */}
+      <Footer showMap />
 
       <ScrollReveal selectors={REVEAL_SELECTORS} />
     </div>

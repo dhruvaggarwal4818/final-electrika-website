@@ -8,12 +8,15 @@ import styles from "./Footer.module.css";
 import { PRODUCT_CATEGORIES } from "@/data/productsData";
 import { WHATSAPP_BASE_URL } from "@/data/constants";
 import QuickEnquiry from "./QuickEnquiry";
+import LocationMap from "./LocationMap";
 
 interface FooterProps {
   hideEnquiry?: boolean;
+  /** Show the "Visit Us" Google Map between the enquiry form and the footer. */
+  showMap?: boolean;
 }
 
-export default function Footer({ hideEnquiry = false }: FooterProps) {
+export default function Footer({ hideEnquiry = false, showMap = false }: FooterProps) {
   const pathname = usePathname();
   const allProducts = PRODUCT_CATEGORIES.flatMap(cat => cat.products);
 
@@ -94,7 +97,10 @@ export default function Footer({ hideEnquiry = false }: FooterProps) {
       {/* 2. Enquiry Form Section */}
       {!hideEnquiry && <QuickEnquiry />}
 
-      {/* 3. Core Corporate Footer */}
+      {/* 3. Store location map (home page only) */}
+      {showMap && <LocationMap />}
+
+      {/* 4. Core Corporate Footer */}
       <footer className={styles.coreFooter} role="contentinfo">
         <div className={styles.footerGrid}>
           {/* Company Intro */}
